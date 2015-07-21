@@ -10,7 +10,7 @@ Greengenes presently lacks a consistent interface for interacting with the centr
 * the ability to create and update records (with appropriate authorization)
 * the ability to BLAST a sequence
 
-The above will be supported through a series of RESTful endpoints which strive to be consistent with respect to HTTP headers, mediatypes and hypermedia. The implementation must be fully non-blocking and support pagination where appropriate. 
+The above will be supported through a series of RESTful endpoints which strive to be consistent with respect to HTTP headers, mediatypes and hypermedia. The implementation must be fully non-blocking and support pagination where appropriate. The implementation of this interface does not remove the benefit of providing bulk files to download.
 
 ## Endpoints
 
