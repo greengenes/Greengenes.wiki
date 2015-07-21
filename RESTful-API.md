@@ -33,10 +33,10 @@ The following endpoints are proposed. All URIs are relative to `https://<hostnam
 | GET | /taxonomy | Retrieve all taxonomy information |
 | GET | /taxonomy{/id} | Retrieve taxonomy information for an ID |
 | GET | /taxonomy{/taxon} | Retrieve taxonomy information for a taxon |		
-| POST | /taxonomy{/id} | Suggest a taxonomy for an ID |
+| POST | /taxonomy{/id}/suggest | Suggest a taxonomy for an ID |
 | GET | /sequence | Retrieve all sequence information |
-| GET | /sequence{/id} | Retrieve sequence information for an ID |
-| GET | /sequence?q={query} | BLAST a sequence | 		
+| GET | /sequence{/id}{?fields} | Retrieve sequence information for an ID |
+| GET | /sequence?blast={sequence} | BLAST a sequence | 		
 | GET | /otu | Retrieve all OTU information |
 | GET | /otu{/id}{?release,similarity} | Retrieve OTU information for an ID |
 | GET | /otu{/taxon}{?release,similarity,taxonomy} | Retrieve OTU information for a taxon |
@@ -64,3 +64,4 @@ The following are a set of user stories that motivate the proposed API:
 * A user wants to retrieve just the unaligned sequences for specific records
 * A user wants to pull just the records associated with Greengenes 13_5, but is only interested in author information for the records
 * A user wants to know if a given NCBI accession is represented
+* A user wants a Greengenes record, and wants the sequence information embedded in the response
