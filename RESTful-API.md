@@ -8,7 +8,6 @@ Greengenes presently lacks a consistent interface for interacting with the centr
 * navigation of the OTU structure
 * a mechanism to allow the community to propose taxonomic changes
 * the ability to create and update records (with appropriate authorization)
-* the ability to BLAST a sequence
 
 The above will be supported through a series of RESTful endpoints which strive to be consistent with respect to HTTP headers, mediatypes and hypermedia. The implementation must be fully non-blocking and support pagination where appropriate. The implementation of this interface does not remove the benefit of providing bulk files to download.
 
@@ -34,9 +33,9 @@ The following endpoints are proposed. All URIs are relative to `https://<hostnam
 | GET | /taxonomy{/id} | Retrieve taxonomy information for an ID |
 | GET | /taxonomy{/taxon} | Retrieve taxonomy information for a taxon |		
 | POST | /taxonomy{/id}/suggest | Suggest a taxonomy for an ID |
-| GET | /sequence | Retrieve all sequence information |
+| GET | /sequence{?fields} | Retrieve all sequence information |
 | GET | /sequence{/id}{?fields} | Retrieve sequence information for an ID |
-| GET | /sequence?blast={sequence} | BLAST a sequence | 		
+| GET | /sequence{/taxon}{?fields}
 | GET | /otu | Retrieve all OTU information |
 | GET | /otu{/id}{?release,similarity} | Retrieve OTU information for an ID |
 | GET | /otu{/taxon}{?release,similarity,taxonomy} | Retrieve OTU information for a taxon |
